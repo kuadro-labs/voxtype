@@ -22,28 +22,14 @@ models/*
 config/vocabulary.txt
 config/corrections.txt
 
-# Legacy git backup (from previous setup)
-.git.disconnected-*/
-
-# Machine-specific notes — real paths, personal vocabulary, measurements taken
-# on this machine. The public docs carry the procedure; .local/ carries the
-# values that are only true here. See .local/README.md.
+# Your own notes, kept out of the repository.
 .local/
 
-# IDE / editor configs (project-specific)
-.kilocode/
+# Editor settings
 .vscode/
 
-
-
-
-# runtime log (was tracked until 2026-07-09)
+# RealtimeSTT's own log, if it is ever written to the working directory
 realtimesst.log
-
-
-# personals
-
-cmd-launch.txt
 
 # Fine-tuning: your recordings, checkpoints and the training environment stay
 # on your computer. Never commit them: the recordings are your voice.
