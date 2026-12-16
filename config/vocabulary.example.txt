@@ -1,0 +1,25 @@
+# voxtype — vocabulary prompt
+#
+# Copy to ~/.config/voxtype/vocabulary.txt and edit.
+#
+# This text is handed to Whisper as its `initial_prompt` before every phrase.
+# Whisper treats it as context it just transcribed, so words appearing here
+# become far more likely to be produced. It is the standard way to teach the
+# model names, jargon and spellings without retraining it.
+#
+# Rules of thumb:
+#   * Write it as natural text, not a bare keyword dump — Whisper conditions
+#     best on something that reads like a transcript.
+#   * Keep it short and *current*. It shares the decoder's context window and is
+#     capped at 180 words; a prompt full of terms you are not saying today only
+#     dilutes the ones you are.
+#   * Spell each term exactly as you want it typed, capitalization included.
+#   * Blank lines and lines starting with '#' are ignored.
+#
+# Verify a change took effect: the startup log prints
+#   VOCAB | <n> words biasing the decoder
+
+We are working on voxtype, a dictation tool built on Whisper, faster-whisper
+and CTranslate2. It types through xdotool on X11 and wtype on Wayland.
+Other terms in use: RealtimeSTT, Silero VAD, ONNX Runtime, CUDA, venv, SDK,
+repo, API, dashboard, changelog.

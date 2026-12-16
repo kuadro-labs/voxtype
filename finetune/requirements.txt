@@ -1,0 +1,12 @@
+# Fine-tuning dependencies, installed into finetune/.venv by finetune/setup.sh.
+# PyTorch is installed first, by setup.sh, from the index for your GPU
+# (NVIDIA: CUDA build; AMD: ROCm build). These versions were tested together.
+
+transformers==5.8.0
+datasets==4.8.5
+accelerate==1.13.0
+jiwer==4.0.0          # word error rate during training
+soundfile==0.13.1
+librosa==0.11.0       # only used to resample recordings that are not 16 kHz
+pyaudio==0.2.14       # record.py
+ctranslate2==4.7.1    # convert.py: the converter only, no GPU needed

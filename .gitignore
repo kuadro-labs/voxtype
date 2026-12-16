@@ -1,0 +1,52 @@
+# Virtual environments
+.venv*/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.eggs/
+
+# Models — stored locally, not in repo (ignore contents, not the dir itself,
+# so the small required file below can be re-included). Speech models are
+# downloaded with ./scripts/voxtype.sh download, or made with finetune/.
+models/*
+# Commit only the small, standard, non-personal support files, so a fresh clone
+# is self-contained and can never hit the cache-wipe failures we saw:
+#   * Silero VAD ONNX (1.8 MB) — replaces the torch.hub/~/.cache dependency
+!models/silero_vad.onnx
+
+# Personal config — the real files live in ~/.config/voxtype/.
+# Only the *.example.txt templates in config/ are tracked.
+config/vocabulary.txt
+config/corrections.txt
+
+# Legacy git backup (from previous setup)
+.git.disconnected-*/
+
+# Machine-specific notes — real paths, personal vocabulary, measurements taken
+# on this machine. The public docs carry the procedure; .local/ carries the
+# values that are only true here. See .local/README.md.
+.local/
+
+# IDE / editor configs (project-specific)
+.kilocode/
+.vscode/
+
+
+
+
+# runtime log (was tracked until 2026-07-09)
+realtimesst.log
+
+
+# personals
+
+cmd-launch.txt
+
+# Fine-tuning: your recordings, checkpoints and the training environment stay
+# on your computer. Never commit them: the recordings are your voice.
+finetune/data/
+finetune/.venv/
+finetune/**/*.wav

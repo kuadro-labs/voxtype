@@ -1,0 +1,38 @@
+# Python dependencies for voxtype. Python 3.11 or 3.12.
+#
+# Easiest: ./install.sh does all of this. By hand, in a fresh venv:
+#   1) PyTorch first. NVIDIA: torch==2.5.1+cu121 torchaudio==2.5.1+cu121 from
+#      https://download.pytorch.org/whl/cu121 . AMD or CPU: torch==2.5.1
+#      torchaudio==2.5.1 from https://download.pytorch.org/whl/cpu
+#   2) pip install -r requirements.txt
+#   3) AMD only: replace ctranslate2 with its ROCm build (README.md, Manual install)
+
+# Core STT pipeline
+faster-whisper==1.1.1
+av==17.0.1            # faster-whisper 1.1.1 audio decoding; av 19 removed an option it uses
+ctranslate2==4.7.1
+requests==2.33.1
+tokenizers==0.22.2
+onnxruntime==1.26.0   # local Silero VAD (see src/silero_onnx_vad.py) — replaces torch.hub
+
+# Audio
+PyAudio==0.2.14
+webrtcvad-wheels==2.0.14
+sounddevice==0.5.5
+
+# ML
+numpy==2.4.4
+RealtimeSTT==0.3.104
+
+# NOTE ON HUGGINGFACE
+# The runtime never contacts HuggingFace. Two former network dependencies are
+# resolved locally instead:
+#   * Silero VAD  -> models/silero_vad.onnx via onnxruntime (was torch.hub)
+#   * Whisper tokenizer -> tokenizer.json inside the model dir (was
+#     Tokenizer.from_pretrained("openai/whisper-*.en"), an HF download)
+# `transformers` was removed: it is only needed by faster-whisper's optional
+# "conversion" extra (HF->CTranslate2), never at runtime.
+# `huggingface-hub` is still pulled in transitively by faster-whisper, but with
+# the tokenizer vendored it is never invoked. Removing it entirely would mean
+# replacing RealtimeSTT/faster-whisper — not worth it. Verified: 0 outbound
+# connections at startup with no offline env set.

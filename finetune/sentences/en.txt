@@ -1,0 +1,170 @@
+# Sentences to record for fine-tuning — English, general and software vocabulary.
+# One sentence per line; lines starting with # are skipped.
+# Read each line naturally, at your normal speaking pace, as you would dictate.
+#
+# Best results come from sentences full of YOUR words: names, jargon, products,
+# the phrases you dictate every day. Copy this file (e.g. sentences/mine.txt),
+# replace or add lines, and record with:  record.py --sentences sentences/mine.txt
+# For another language, write the sentences in that language.
+
+# --- General conversational ---
+I need to check this later.
+Let me think about that for a moment.
+That's not quite what I was looking for.
+Can you show me how that works?
+I want to try a different approach.
+Let me open a new file.
+Save the current state before we continue.
+That function is not returning the right value.
+I think there is a bug somewhere in this section.
+We need to refactor this part of the code.
+Let me search for that variable across the project.
+The output does not match what I expected.
+I will come back to this later.
+Run the build again and check the errors.
+Something is wrong with the configuration.
+Let me read the documentation first.
+That dependency is not installed yet.
+We should add a comment here to explain this.
+I need to restart the program to apply the changes.
+Check if the file exists before opening it.
+
+# --- Git / version control ---
+git commit -m "fix rendering pipeline"
+git pull origin main
+git push
+git merge the feature branch
+create a new branch for this feature
+check the git log to see recent changes
+git status shows modified files
+git stash the current changes
+git checkout the previous version
+open a pull request for review
+rebase the branch on main
+git diff shows the changes I made
+squash the commits before merging
+tag this version as release one point zero
+
+# --- Programming ---
+declare a new struct for the mesh data
+use nullptr instead of null in modern C++
+add a pragma once at the top of the header
+the enum class should have explicit values
+define the function signature in the header file
+the template parameter is missing
+initialize the vector before pushing elements
+use a smart pointer instead of raw pointer
+the destructor is not being called properly
+pass the argument by const reference
+the lambda captures the wrong variable
+add a static cast to convert the type
+the iterator is out of bounds
+use range-based for loop here
+forward declare the class in the header
+the namespace is not closed properly
+override the virtual function in the derived class
+check if the pointer is valid before dereferencing
+allocate memory on the stack not the heap
+the constexpr value is evaluated at compile time
+
+# --- Python ---
+import the module at the top of the file
+define a class with an init method
+use a list comprehension to filter the data
+open the file with a context manager
+catch the exception and log the error
+install the package using pip
+the virtual environment is activated
+run the script from the command line
+parse the JSON response from the API
+use f-string formatting for the output
+the dictionary key does not exist
+iterate over the items in the dictionary
+write unit tests for this function
+the async function returns a coroutine
+serialize the object to JSON
+
+# --- System / tools ---
+open a new terminal window
+check the process list with ps aux
+kill the process by its ID
+monitor GPU usage with rocm-smi
+check available disk space
+list the files in the directory
+set the environment variable
+run the script with sudo permissions
+check the system logs for errors
+mount the external drive
+copy the file to the destination
+compress the folder into an archive
+check the network connection
+update the system packages
+restart the display server
+
+# --- Everyday writing ---
+Thanks for your message, I will get back to you tomorrow.
+Could we move the meeting to Thursday afternoon?
+I have attached the document you asked for.
+Please let me know if anything is unclear.
+The delivery is expected at the end of next week.
+I am working from home today, so call me on my mobile.
+Let me know what time works best for you.
+Sorry for the late reply, I was away for a few days.
+We need to finish this before the deadline on Friday.
+Can you send me the latest version of the report?
+I agree with most of your points, but not the last one.
+The price includes shipping and taxes.
+Remember to buy milk, bread and coffee on the way home.
+The appointment is at half past nine on Monday morning.
+I will be out of the office until the twentieth.
+Please forward this email to the rest of the team.
+We should discuss this in more detail next time.
+The weather forecast says it will rain all weekend.
+Happy birthday, I hope you have a wonderful day!
+I could not open the file, could you send it again?
+Let us start with a short summary of last week.
+The train was delayed by about twenty minutes.
+I would like to book a table for four people at eight.
+Our phone number has changed, please update your contacts.
+First, open the settings. Then, choose the network tab.
+Write down the main ideas before you start the draft.
+The results look promising, although the sample is small.
+Make sure the backup finished before you shut down.
+I think the second option is cheaper in the long run.
+Do you have any questions about the new schedule?
+The package arrived damaged, so I asked for a refund.
+Can you remind me to call the dentist tomorrow?
+That is a good question, and I do not know the answer yet.
+We will need at least three more people for this project.
+Please read the instructions carefully before you begin.
+The conference starts on the fifth of March in the morning.
+Here is a quick update on where things stand.
+The new version is faster, but it uses more memory.
+I will try again later and let you know how it goes.
+Could you explain that last part one more time?
+We spent about two hours on the phone yesterday.
+The library closes at six on Saturdays.
+Turn left at the second traffic light, then go straight.
+My password expired, so I had to choose a new one.
+The meeting notes are in the shared folder.
+I usually go for a walk after lunch.
+The invoice number is at the top right of the page.
+Let us take a short break and continue in ten minutes.
+I prefer tea in the morning and coffee after lunch.
+Thank you all for your help with this, it made a big difference.
+Is the event indoors or outdoors?
+I left my keys on the kitchen table again.
+Please double check the address before sending.
+Our goal for this quarter is to reduce errors by half.
+It was nice meeting you, see you next week.
+The screen keeps flickering when I connect the second monitor.
+I need a quiet room for the interview at three.
+Can we split the cost between the four of us?
+The children are on holiday until the end of the month.
+Write the date in the format day, month, year.
+Let me read that back to you to make sure it is right.
+The battery lasts about six hours on a full charge.
+I will update the list and share it this evening.
+Please speak a little louder, the line is not very clear.
+The store opens at nine and closes at seven.
+I am not sure, but I think it was last Tuesday.

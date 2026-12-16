@@ -1,0 +1,33 @@
+# voxtype — correction dictionary
+#
+# Copy to ~/.config/voxtype/corrections.txt and edit.
+#
+# Deterministic search-and-replace applied to every finalized phrase before it
+# is typed. This is the backstop for words the model gets wrong *consistently*
+# — a product name, a surname, a piece of jargon. No decoder tuning fixes a word
+# the model has never heard; a substitution does, every time.
+#
+# Format:  misheard text => intended text
+#
+#   * Matching is case-insensitive and word-boundary anchored, so "port" will
+#     not match inside "portal".
+#   * A capitalized match produces a capitalized replacement:
+#     "Dashport" -> "Dashboard".
+#   * Multi-word phrases on the left are fine; any run of whitespace matches.
+#   * Rules apply top to bottom, so a later rule can rewrite an earlier result.
+#   * Blank lines and lines starting with '#' are ignored. A malformed line is
+#     reported in the log and skipped — it will not stop dictation.
+#
+# Find your own candidates by grepping a session for words you had to fix:
+#   grep FINAL ~/.local/share/voxtype/session.log
+#
+# Verify: the startup log prints
+#   FIXES | <n> correction rules from <path>
+# and each applied fix is logged as a FIX line when VOXTYPE_TYPING_DIAG=1.
+
+# --- examples: delete these and add your own ---
+dashport      => dashboard
+vox type      => voxtype
+see translate => CTranslate2
+ex do tool    => xdotool
+way land      => Wayland
